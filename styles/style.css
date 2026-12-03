@@ -216,6 +216,10 @@
 }
 
 @media (width >= 768px) {
+  .header {
+    justify-content: normal;
+  }
+  
   .header__logo {
     position: relative;
     inset-inline-start: calc(-1 * var(--main-gap));
@@ -304,7 +308,6 @@
 @media (width >= 1024px) {
   .header {
     min-block-size: 640px;
-    justify-content: normal;
   }
 
   .header__theme-menu {
